@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+skimlit_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and models
+pubmed-rct/
+data/
+models/
+*.pth
+*.pt
+
+# Logs and artifacts
+logs/
+outputs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
