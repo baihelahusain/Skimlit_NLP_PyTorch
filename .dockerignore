@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+.venv/
+.venv-1/
+.git/
+.gitignore
+README.md
