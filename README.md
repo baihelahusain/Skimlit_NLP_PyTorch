@@ -7,6 +7,9 @@ This repository contains:
 - `train.py`: training/evaluation scaffold
 - `SkimLit_PyTorch.ipynb` and `SkimLit_NLP_Project.ipynb`: exploratory notebooks
 
+## Demo
+- `Link`: http://52.23.205.140:8501
+
 ## Dataset
 
 The project uses the PubMed 200k RCT dataset from:
