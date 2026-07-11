@@ -71,12 +71,6 @@ sudo systemctl start docker
 sudo docker build -t skimlit-app .
 sudo docker run -d -p 80:8501 skimlit-app
 ```
-
-## Acknowledgments
-
-- Franck Dernoncourt and Ji Young Lee for the PubMed 200k RCT dataset
-- Original paper: https://arxiv.org/abs/1710.06071
-
 ## Quick start (notebooks)
 
 Open one of the notebooks and run the cells in order:
