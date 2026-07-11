@@ -25,6 +25,57 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+## Local setup
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Docker run
+
+```bash
+docker build -t skimlit-app .
+docker run -p 8501:8501 skimlit-app
+```
+
+## Deploy to GitHub
+
+1. Create a new repository on GitHub.
+2. Push the project:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin <YOUR_GITHUB_REPO_URL>
+git push -u origin main
+```
+
+## Deploy to AWS
+
+### Recommended: AWS App Runner
+1. Create a container image from the included Dockerfile.
+2. Connect your GitHub repository in AWS App Runner.
+3. Deploy the service and expose port 8501.
+
+### Alternative: EC2 with Docker
+```bash
+sudo apt update
+sudo apt install docker.io -y
+sudo systemctl enable docker
+sudo systemctl start docker
+sudo docker build -t skimlit-app .
+sudo docker run -d -p 80:8501 skimlit-app
+```
+
+## Acknowledgments
+
+- Franck Dernoncourt and Ji Young Lee for the PubMed 200k RCT dataset
+- Original paper: https://arxiv.org/abs/1710.06071
 
 ## Quick start (notebooks)
 
