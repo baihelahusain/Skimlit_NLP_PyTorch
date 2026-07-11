@@ -75,17 +75,6 @@ sudo docker run -d -p 80:8501 skimlit-app
 
 Open one of the notebooks and run the cells in order:
 - `SkimLit_PyTorch.ipynb`
-- `SkimLit_NLP_Project.ipynb`
-
-## Training script
-
-`train.py` provides a training pipeline scaffold. It expects preprocessed inputs and a tokenizer/embedding pipeline that you will need to implement for full training.
-
-Example invocation:
-
-```bash
-python train.py --model tribrid --epochs 5 --batch_size 32
-```
 
 ## Notes
 
