@@ -8,7 +8,7 @@ This repository contains:
 - `SkimLit_PyTorch.ipynb` and `SkimLit_NLP_Project.ipynb`: exploratory notebooks
 
 ## Demo
-- `Link`: http://52.23.205.140:8501
+- `Link`: http://32.194.112.82:8501/
 
 ## Dataset
 
